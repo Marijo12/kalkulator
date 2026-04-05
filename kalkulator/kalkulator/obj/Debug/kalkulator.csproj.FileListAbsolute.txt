@@ -1,0 +1,8 @@
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\bin\Debug\kalkulator.exe.config
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\bin\Debug\kalkulator.exe
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\bin\Debug\kalkulator.pdb
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\obj\Debug\kalkulator.csprojResolveAssemblyReference.cache
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\obj\Debug\kalkulator.MainForm.resources
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\obj\Debug\kalkulator.csproj.GenerateResource.Cache
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\obj\Debug\kalkulator.exe
+C:\Users\marij\Documents\SharpDevelop Projects\kalkulator\kalkulator\obj\Debug\kalkulator.pdb
